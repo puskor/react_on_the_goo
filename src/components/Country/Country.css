@@ -1,0 +1,11 @@
+.countryCss{
+    border: 1px solid red;
+    border-radius: 4px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bgChange{
+    background-color: green;
+    color: white;
+}

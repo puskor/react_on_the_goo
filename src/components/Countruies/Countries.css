@@ -1,0 +1,17 @@
+.countriesCss{
+  max-width: 1024px;
+
+    display: grid;
+    gap: 4px;
+    grid-template-columns: auto auto auto;
+    
+}
+
+.smallImg{
+    width: 100px;
+
+}
+
+.showFlag{
+    display: flex;
+}
